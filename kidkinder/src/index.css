@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html, body, #root {
+height: 100%;
+}
+
+
+/* custom small playful utilities */
+.bg-dots {
+background-image: radial-gradient(rgba(255,255,255,0.12) 1px, transparent 1px);
+background-size: 16px 16px;
+}
+
+
+.roundy {
+border-radius: 18px;
+}
+
+
+.card-shadow {
+box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}

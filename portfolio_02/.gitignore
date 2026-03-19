@@ -1,0 +1,57 @@
+# Frontend
+portfolio_frontend/node_modules/
+portfolio_frontend/.env
+portfolio_frontend/.env.local
+portfolio_frontend/.env.*.local
+portfolio_frontend/.DS_Store
+portfolio_frontend/.vite/
+portfolio_frontend/dist/
+portfolio_frontend/*.log
+portfolio_frontend/npm-debug.log*
+portfolio_frontend/yarn-debug.log*
+portfolio_frontend/yarn-error.log*
+portfolio_frontend/.idea/
+portfolio_frontend/.vscode/
+portfolio_frontend/*.swp
+portfolio_frontend/*.swo
+
+# Backend
+portfolio_backend/node_modules/
+portfolio_backend/.env
+portfolio_backend/.env.local
+portfolio_backend/.DS_Store
+portfolio_backend/*.log
+portfolio_backend/npm-debug.log*
+portfolio_backend/yarn-debug.log*
+portfolio_backend/yarn-error.log*
+portfolio_backend/.idea/
+portfolio_backend/.vscode/
+portfolio_backend/*.swp
+portfolio_backend/*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+*.sublime-project
+*.sublime-workspace
+
+# Misc
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
